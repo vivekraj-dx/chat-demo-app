@@ -152,7 +152,7 @@ const SimpleChatDemo = () => {
       
       {/* Messages Container - Scrollable */}
       <div className="flex-1 overflow-y-auto scrollbar-thin">
-        <div className="flex justify-center min-w-0 pb-32 pt-4 pl-3 pr-3">
+        <div className="flex justify-center min-w-0 pb-0 pt-4 pl-3 pr-3">
           <div className="max-w-4xl w-full space-y-6 px-3">
               {messages.map((message, index) => {
                 const messageId = message.message_luid || message.id || message.message_id;
