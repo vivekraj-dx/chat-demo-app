@@ -1,0 +1,294 @@
+@import "tailwindcss";
+@import "@fontsource/inter/latin.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/700.css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* App Brand Colors */
+  --app-charcoal-blue: #1E293B;
+  --app-white: #FFFFFF;
+  --app-cream: #FFFDF6;
+  --app-text-black: #1E293B;
+  --app-text-gray: #848484;
+  --app-text-lightgray: #787F89;
+
+  /* App Background Colors */
+  --app-bg-gray: #F3F4F6;
+  --app-stroke-gray: #EAEBED;
+  --app-stroke2-gray: #E4E5E5;
+  --app-stroke3-gray: #AAB9D8;
+  --app-stroke4-gray: #EDEEEE;
+  --app-tags-gray: #F0F1F5;
+  --app-sidebar-bg: #F5F5F5;
+
+  /* App Theme Colors */
+  --app-light-blue1: #C8E0FF;
+  --app-light-blue2: #E9F2FF;
+  --app-light-blue3: #CCEEFD;
+  --app-stroke-blue: #DAEAFF;
+  --app-light-green1: #CDEAA3;
+  --app-light-green2: #EEF9E2;
+  --app-light-green3: #BEE4A1;
+  --app-light-green4: #CEEBB8;
+  --app-light-green5: #EFF8E8;
+  --app-stroke-green: #E4F6CA;
+  --app-red: #DD3E3E;
+  --app-light-red: #F1B4B4;
+
+  /* Category Colors */
+  --strategy-blue: #A9E4FF;
+  --research-yellow: #FBDC84;
+  --analysis-green: #BEE4A1;
+  --success-green: #179a47;
+  --primary-green: #4AA44B;
+  --decision-purple: #E3D5F8;
+  --coral-red: #F07E73;
+  --coral-red-soft: #FFD2D2;
+  --card-grey-bg: #FBFCFC;
+  --semantic-blue: #4665DE;
+
+  /* Legacy Colors */
+  --primary-color: #0078D4;
+  --background-color: #ffffff;
+  --background-color1: #FBFBFB;
+  --background-color2: #F2F2F2;
+  --background-color3: #0078D41A;
+  --background-color4: #E5F2FB;
+  --background-color5: #EFF6FF;
+  --background-color6: #F9FAFB;
+  --background-color7: #FAFAFA;
+  --background-color8: #1E293B;
+  --background-color9: #E5E7EB;
+  --background-color10: #FAF5E8;
+
+  /* Text Colors */
+  --text-color: #111827;
+  --text-color1: #222222; 
+  --text-color2: #4B5563;
+  --text-color3: #555555;
+  --text-color4: #666666;
+  --text-color5: #6B7280;
+  --text-color6: #374151;
+  --text-color7: #64748B;
+  --text-color8: #9CA3AF;
+  --text-color9: #2563EB;
+  --text-color10: #3F3F46;
+  --text-color11: #1D4ED8;
+
+  /* Base Styles */
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--app-text-black);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --radius: 0.625rem;
+
+  /* Shadcn/UI Theme Variables */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--app-text-black);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: var(--app-charcoal-blue);
+  --primary-foreground: #FFFFFF;
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: #F5F5F5;
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+/* Tailwind Theme Mapping */
+@theme inline {
+  --color-app-text-primary: var(--app-charcoal-blue);
+  --color-app-white: var(--app-white);
+  --color-app-cream: var(--app-cream);
+  --color-app-bg-gray: var(--app-bg-gray);
+  --color-app-text-black: var(--app-text-black);
+  --color-app-text-gray: var(--app-text-gray);
+  --color-app-text-lightgray: var(--app-text-lightgray);
+  --color-app-stroke-gray: var(--app-stroke-gray);
+  --color-app-stroke2-gray: var(--app-stroke2-gray);
+  --color-app-stroke3-gray: var(--app-stroke3-gray);
+  --color-app-tags-gray: var(--app-tags-gray);
+  --color-app-light-blue1: var(--app-light-blue1);
+  --color-app-light-blue2: var(--app-light-blue2);
+  --color-app-stroke-blue: var(--app-stroke-blue);
+  --color-app-light-green1: var(--app-light-green1);
+  --color-app-light-green2: var(--app-light-green2);
+  --color-app-light-green3: var(--app-light-green3);
+  --color-app-stroke-green: var(--app-stroke-green);
+  --color-app-red: var(--app-red);
+  --color-app-light-red: var(--app-light-red);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Base Styles */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* Thesys Message Animation */
+.thesys-message-container {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.thesys-message-container.thesys-loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Manrope', 'Inter', sans-serif, system-ui, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+  }
+  .font-manrope {
+    font-family: 'Manrope', 'Inter', sans-serif;
+  }
+}
+
+/* Typography Classes */
+.user-message-text {
+  font-family: Manrope;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 22px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+
+.agent-name-text {
+  font-family: Manrope;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 128%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+
+/* Scrollbar Styles - Cross-browser thin scrollbar */
+.scrollbar-thin {
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: #F1F1F1 transparent;
+  
+  /* For older Firefox versions */
+  -moz-scrollbar-width: thin;
+}
+
+/* WebKit browsers (Chrome, Safari, Edge Chromium, Opera) */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 2px;
+  height: 2px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #F1F1F1;
+  border-radius: 16px;
+  /* Smooth transitions */
+  transition: background-color 0.2s ease;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background-color: #E0E0E0;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* For horizontal scrollbars */
+.scrollbar-thin::-webkit-scrollbar:horizontal {
+  height: 2px;
+}
+
+/* For vertical scrollbars */
+.scrollbar-thin::-webkit-scrollbar:vertical {
+  width: 2px;
+}
+
+.app-chat-bubble-bg {
+  background: var(--background-color10);
+}
+
+.app-primary-bg {
+  background: var(--app-charcoal-blue);
+}
+
+.c1-chart-wrapper-options {
+  z-index: 1;
+}
